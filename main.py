@@ -10,6 +10,7 @@ client = OpenAI(api_key=API_KEY)
 
 response = client.chat.completions.create(
     model="gpt-4o",
+    temperature=1.0,
     messages=[{"role": "user", "content": "how is the weather today in UK"}],
 )
 
